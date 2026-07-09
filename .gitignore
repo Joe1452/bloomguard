@@ -1,0 +1,36 @@
+# Build output
+build/
+out/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Generated at runtime
+dataset0.txt
+dataset00.txt
+dataset1.txt
+dataset2.txt
+dataset3.txt
+Beta1.txt
+Beta2.txt
+Beta3.txt
+
+# Large external corpus (download separately — see README)
+rockyou.txt
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
